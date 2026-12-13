@@ -1,0 +1,56 @@
+/* ==========================================================================
+   Themes — two individually designed colour systems
+   Light is the default; dark overrides via [data-theme="dark"].
+   ========================================================================== */
+
+:root {
+  /* ---- Type & shared tokens ---- */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas,
+    monospace;
+
+  /* ---- Light theme (default) ---- */
+  --color-bg: #f5f4ef;
+  --color-surface: #ffffff;
+  --color-surface-hover: #fbfbf8;
+  --color-surface-sunken: #eeece4;
+  --color-text: #191c18;
+  --color-text-muted: #686d63;
+  --color-accent: #667a28;
+  --color-accent-strong: #556621;
+  --color-accent-soft: rgba(102, 122, 40, 0.1);
+  --color-on-accent: #f5f4ef;
+  --color-border: #daddd3;
+  --color-border-strong: #c5cab8;
+  --color-grid: rgba(25, 28, 24, 0.045);
+
+  --shadow-sm: 0 1px 2px rgba(25, 28, 24, 0.05);
+  --shadow-md: 0 8px 24px -12px rgba(25, 28, 24, 0.18);
+  --shadow-lg: 0 24px 60px -28px rgba(25, 28, 24, 0.28);
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  /* ---- Dark theme ---- */
+  --color-bg: #101210;
+  --color-surface: #191c18;
+  --color-surface-hover: #1f231c;
+  --color-surface-sunken: #141712;
+  --color-text: #eaece5;
+  --color-text-muted: #969b90;
+  --color-accent: #c5d86d;
+  --color-accent-strong: #d3e485;
+  --color-accent-soft: rgba(197, 216, 109, 0.12);
+  --color-on-accent: #101210;
+  --color-border: #30362d;
+  --color-border-strong: #3d4536;
+  --color-grid: rgba(234, 236, 229, 0.035);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 30px -14px rgba(0, 0, 0, 0.7);
+  --shadow-lg: 0 30px 70px -30px rgba(0, 0, 0, 0.85);
+
+  color-scheme: dark;
+}

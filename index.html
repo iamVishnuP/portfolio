@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>Vishnu P. | Python Backend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Vishnu P., a Python Backend Developer specializing in Django, Django REST Framework, REST APIs, and AI integration."
+    />
+    <meta name="author" content="Vishnu P." />
+    <meta name="theme-color" content="#101210" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f5f4ef" media="(prefers-color-scheme: light)" />
+    <link rel="canonical" href="https://vishnup.dev/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vishnu P. | Python Backend Developer" />
+    <meta
+      property="og:description"
+      content="Backend Developer specializing in Python, Django, Django REST Framework, REST APIs, and AI integration."
+    />
+    <meta property="og:image" content="/images/exam-tutor.png" />
+    <meta property="og:url" content="https://vishnup.dev/" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vishnu P. | Python Backend Developer" />
+    <meta
+      name="twitter:description"
+      content="Backend Developer specializing in Python, Django, Django REST Framework, REST APIs, and AI integration."
+    />
+    <meta name="twitter:image" content="/images/exam-tutor.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply the saved / OS theme before paint to avoid a flash -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme')
+          var theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+          document.documentElement.dataset.theme = theme
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light'
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
