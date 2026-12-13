@@ -23,14 +23,7 @@ integration.
 - Respects `prefers-reduced-motion`; includes semantic HTML, focus styles, and
   SEO/Open Graph metadata.
 
-## Getting Started
 
-```bash
-npm install
-npm run dev      # start the dev server
-npm run build    # production build to /dist
-npm run preview  # preview the production build
-```
 
 ## Project Structure
 
@@ -51,7 +44,3 @@ portfolio/
 └── package.json
 ```
 
-## Deployment
-
-The build output in `dist/` can be deployed to Vercel, Netlify, or any static
-host.
