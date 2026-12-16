@@ -674,6 +674,10 @@
   .projects__grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .skills__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* Mobile */
@@ -694,6 +698,28 @@
     grid-template-columns: 1fr;
   }
 
+  .skills__grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .skill-group {
+    padding: 1.25rem;
+  }
+
+  .hero__aside {
+    gap: 1.5rem;
+  }
+
+  .code-card__body {
+    font-size: 0.72rem;
+    padding: 1rem 1rem 1.15rem;
+  }
+
+  .footer__links {
+    flex-wrap: wrap;
+  }
+
   .hero__actions .btn,
   .contact__actions .btn {
     flex: 1 1 auto;
@@ -710,5 +736,18 @@
 
   .footer__copy {
     flex-direction: column;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .hero__avatar {
+    width: min(200px, 58vw);
+    height: min(200px, 58vw);
+  }
+
+  .code-card__body {
+    font-size: 0.7rem;
+    line-height: 1.7;
   }
 }
